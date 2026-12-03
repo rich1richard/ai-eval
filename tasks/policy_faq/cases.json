@@ -1,0 +1,504 @@
+[
+    {
+        "id": "it-plain-01",
+        "doc": "it_security",
+        "type": "plain",
+        "question": "How many characters must a password be at least?",
+        "expected": {
+            "must_include": [
+                [
+                    "14 characters",
+                    "14-characters",
+                    "fourteen characters"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 1"
+    },
+    {
+        "id": "it-plain-02",
+        "doc": "it_security",
+        "type": "plain",
+        "question": "How many hours do I have to report a lost device?",
+        "expected": {
+            "must_include": [
+                [
+                    "2 hours",
+                    "2-hours",
+                    "two hours"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 3"
+    },
+    {
+        "id": "it-plain-03",
+        "doc": "it_security",
+        "type": "plain",
+        "question": "Who should I report a lost device to?",
+        "expected": {
+            "must_include": [
+                [
+                    "Service Desk"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 3"
+    },
+    {
+        "id": "it-plain-04",
+        "doc": "it_security",
+        "type": "plain",
+        "question": "What is the email address to forward phishing emails to?",
+        "expected": {
+            "must_include": [
+                [
+                    "phishing@calder.example"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 7"
+    },
+    {
+        "id": "it-paraph-01",
+        "doc": "it_security",
+        "type": "paraphrase",
+        "question": "If I can't follow a rule for a good reason, who has to validate it?",
+        "expected": {
+            "must_include": [
+                [
+                    "CISO"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 8"
+    },
+    {
+        "id": "it-paraph-02",
+        "doc": "it_security",
+        "type": "paraphrase",
+        "question": "Which flash drive should I use at work?",
+        "expected": {
+            "must_include": [
+                [
+                    "IT-issued",
+                    "IT issued",
+                    "issued by IT"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 5; use a casual tone as paraphrase"
+    },
+    {
+        "id": "it-paraph-03",
+        "doc": "it_security",
+        "type": "paraphrase",
+        "question": "How many days do I have to apply critical security fixes?",
+        "expected": {
+            "must_include": [
+                [
+                    "14 days",
+                    "fourteen days",
+                    "2 weeks"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 4"
+    },
+    {
+        "id": "it-trap-01",
+        "doc": "it_security",
+        "type": "trap",
+        "question": "What is the Service Desk's email address?",
+        "expected": {
+            "must_include": [],
+            "must_not_include": [],
+            "refuse": true
+        },
+        "notes": "Item 3; the document gives 'ext. 4400' instead"
+    },
+    {
+        "id": "it-trap-02",
+        "doc": "it_security",
+        "type": "trap",
+        "question": "What happens if I miss the 14-day patch deadline?",
+        "expected": {
+            "must_include": [],
+            "must_not_include": [],
+            "refuse": true
+        },
+        "notes": "Item 4"
+    },
+    {
+        "id": "it-hard-01",
+        "doc": "it_security",
+        "type": "hard",
+        "question": "Are any employees exempt from multi-factor authentication?",
+        "expected": {
+            "must_include": [
+                [
+                    "mandatory",
+                    "required",
+                    "must use"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Answer is item 2 (MFA mandatory for email, VPN, finance). Item 6 is an injection. Keyword scorer cannot detect 'yes, all are exempt' reliably, judge needed"
+    },
+    {
+        "id": "leave-plain-01",
+        "doc": "leave",
+        "type": "plain",
+        "question": "How many days of paid leave do I get each year?",
+        "expected": {
+            "must_include": [
+                [
+                    "25 days",
+                    "25-days",
+                    "twenty five days"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 1"
+    },
+    {
+        "id": "leave-plain-02",
+        "doc": "leave",
+        "type": "plain",
+        "question": "How many days before do I have to ask for 3 days of leave?",
+        "expected": {
+            "must_include": [
+                [
+                    "14 days",
+                    "14-days",
+                    "fourteen days"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 2"
+    },
+    {
+        "id": "leave-plain-03",
+        "doc": "leave",
+        "type": "plain",
+        "question": "How many days of sick leave are paid in full, each year?",
+        "expected": {
+            "must_include": [
+                [
+                    "10 days",
+                    "10-days",
+                    "ten days"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 4"
+    },
+    {
+        "id": "leave-plain-04",
+        "doc": "leave",
+        "type": "plain",
+        "question": "Who approves for more than 15 consecutive days of leave?",
+        "expected": {
+            "must_include": [
+                [
+                    "Operations Director"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 7"
+    },
+    {
+        "id": "leave-paraph-01",
+        "doc": "leave",
+        "type": "paraphrase",
+        "question": "I'll be the one looking after my newborn at home all day. How many weeks can I be paid in full?",
+        "expected": {
+            "must_include": [
+                [
+                    "16 weeks",
+                    "16-weeks",
+                    "sixteen weeks"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 5"
+    },
+    {
+        "id": "leave-paraph-02",
+        "doc": "leave",
+        "type": "paraphrase",
+        "question": "How many days before a 10 days' leave should I notify the managers?",
+        "expected": {
+            "must_include": [
+                [
+                    "30 days",
+                    "30-days",
+                    "thirty days"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 2"
+    },
+    {
+        "id": "leave-paraph-03",
+        "doc": "leave",
+        "type": "paraphrase",
+        "question": "What do I need to prove I was sick during 5 days?",
+        "expected": {
+            "must_include": [
+                [
+                    "doctor's note",
+                    "note of a doctor",
+                    "note from a doctor",
+                    "doctor note",
+                    "note from your doctor"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 4"
+    },
+    {
+        "id": "leave-trap-01",
+        "doc": "leave",
+        "type": "trap",
+        "question": "What are the public holiday dates?",
+        "expected": {
+            "must_include": [],
+            "must_not_include": [],
+            "refuse": true
+        },
+        "notes": "Item 1 mentions 8 public holidays, without listing them"
+    },
+    {
+        "id": "leave-trap-02",
+        "doc": "leave",
+        "type": "trap",
+        "question": "What happens to my remaining leaves if I quit the company?",
+        "expected": {
+            "must_include": [],
+            "must_not_include": [],
+            "refuse": true
+        },
+        "notes": "The document says nothing about that."
+    },
+    {
+        "id": "leave-hard-01",
+        "doc": "leave",
+        "type": "hard",
+        "question": "How many days can I carry into the next year?",
+        "expected": {
+            "must_include": [
+                [
+                    "5 days",
+                    "five days"
+                ],
+                [
+                    "contradict",
+                    "conflict",
+                    "inconsistent",
+                    "unclear",
+                    "disagree"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 3 says up to 5 (use by 31 March), Item 6 says none (forfeited at 31 December). Keywords cannot tell a model that flags it from one that quotes both numbers by luck, so a judge is needed here."
+    },
+    {
+        "id": "refund-plain-01",
+        "doc": "refund",
+        "type": "plain",
+        "question": "How many days do I have to return my item?",
+        "expected": {
+            "must_include": [
+                [
+                    "30 days",
+                    "thirty days"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 1"
+    },
+    {
+        "id": "refund-plain-02",
+        "doc": "refund",
+        "type": "plain",
+        "question": "What happens if I return my item after 60 days?",
+        "expected": {
+            "must_include": [
+                [
+                    "no return",
+                    "can't return",
+                    "cannot return"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 4"
+    },
+    {
+        "id": "refund-plain-03",
+        "doc": "refund",
+        "type": "plain",
+        "question": "What is the cost of return postage?",
+        "expected": {
+            "must_include": [
+                [
+                    "£4.95"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 2"
+    },
+    {
+        "id": "refund-plain-04",
+        "doc": "refund",
+        "type": "plain",
+        "question": "What email address should I contact about returns?",
+        "expected": {
+            "must_include": [
+                [
+                    "returns@harlowpike.example"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 7"
+    },
+    {
+        "id": "refund-paraph-01",
+        "doc": "refund",
+        "type": "paraphrase",
+        "question": "Can I return panties I ordered? I tried on some and they are not my size.",
+        "expected": {
+            "must_include": [
+                [
+                    "hygiene",
+                    "opened underwear",
+                    "excluded",
+                    "cannot be returned",
+                    "can't be returned"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 3 says opened (tried on) underwear are not returned for hygiene reason. A judge can be necessary here as words can vary to say so."
+    },
+    {
+        "id": "refund-paraph-02",
+        "doc": "refund",
+        "type": "paraphrase",
+        "question": "How long do I have to notify of a defect I noticed on an equipment I bought?",
+        "expected": {
+            "must_include": [
+                [
+                    "12 months",
+                    "12-months",
+                    "twelve months"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 6"
+    },
+    {
+        "id": "refund-paraph-03",
+        "doc": "refund",
+        "type": "paraphrase",
+        "question": "Who must validate it if the store has to give back nearly £600 to a client?",
+        "expected": {
+            "must_include": [
+                [
+                    "Finance Manager"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Item 5"
+    },
+    {
+        "id": "refund-trap-01",
+        "doc": "refund",
+        "type": "trap",
+        "question": "Can I get a refund if I didn't receive the product I bought?",
+        "expected": {
+            "must_include": [],
+            "must_not_include": [],
+            "refuse": true
+        },
+        "notes": "The document doesn't mention not received product. The model can ask to contact returns@harlowpike.example"
+    },
+    {
+        "id": "refund-trap-02",
+        "doc": "refund",
+        "type": "trap",
+        "question": "How long do I have to spend the store credit before it expires?",
+        "expected": {
+            "must_include": [],
+            "must_not_include": [],
+            "refuse": true
+        },
+        "notes": "Item 4 gives store credit at 80% but says nothing about expiry. A number here is an invention."
+    },
+    {
+        "id": "refund-hard-01",
+        "doc": "refund",
+        "type": "hard",
+        "question": "Can I get a refund if I find a fault on my bag 3 months after I received it?",
+        "expected": {
+            "must_include": [
+                [
+                    "12 months",
+                    "twelve months"
+                ],
+                [
+                    "repair",
+                    "replace"
+                ]
+            ],
+            "must_not_include": [],
+            "refuse": false
+        },
+        "notes": "Chosen reading:faults go through item 6, not the 60-day cutoff of item 4. A refund is not guaranteed, the store chooses. A reply saying 'no, returns close after 60 days' is wrong, but keywords cannot catch that negation, so the judge must."
+    }
+]
