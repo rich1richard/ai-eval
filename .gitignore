@@ -56,3 +56,8 @@ coverage.xml
 .idea/
 .DS_Store
 Thumbs.db
+
+
+# Custom excludes
+_drills/
+coaching_memory_card.md
